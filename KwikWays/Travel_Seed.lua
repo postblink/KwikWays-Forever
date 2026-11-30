@@ -1,0 +1,3 @@
+-- Reserved for reviewed first-party measurements only. No seeded journeys in this qualification build.
+local _, K = ...
+K.TravelSeed = {}

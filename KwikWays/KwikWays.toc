@@ -1,0 +1,30 @@
+## Interface: 16001
+
+## Title: |cFFFFD100Kwik|r|cFFD2B48CWays|r
+## IconTexture: Interface\Icons\INV_Misc_Map_01
+## Notes: Native map guidance and locally surveyed flights and boat crossings for WoW Forever.
+## Author: Lucas Boyles
+## Version: 1.0.0
+## X-License: GPL-3.0-or-later
+## OptionalDeps: Polestar
+## SavedVariables: KwikWaysDB
+## SavedVariablesPerCharacter: KwikWaysNativeDB
+
+Config.lua
+Appearance.lua
+Core.lua
+Native_Map.lua
+Travel_Seed.lua
+Survey.lua
+Tracker_Cooldowns.lua
+Engine_Graph.lua
+GPS.lua
+Observations.lua
+Passive_Export.lua
+Polestar_Arrow.lua
+WalkingPath.lua
+UI_WorldMapOverlay.lua
+UI_Minimap.lua
+UI_HUDTracker.lua
+UI_GPS.lua
+UI_Options.lua

@@ -1,0 +1,17 @@
+KwikWays for World of Warcraft: Forever
+Copyright (C) 2026 Lucas Boyles
+SPDX-License-Identifier: GPL-3.0-or-later
+
+KwikWays is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option)
+any later version.
+
+KwikWays is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See LICENSE for details.
+
+KwikWays is an independent addon, not an official Blizzard product. It
+references game APIs and textures provided by the installed client and
+can call optional APIs provided by separately installed addons. Their
+code, datasets and textures are not part of this distribution.

@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="KWIKMAPSTOGGLEGPS" header="KWIKMAPS">
+        KwikMapsToggleGPS();
+    </Binding>
+</Bindings>
