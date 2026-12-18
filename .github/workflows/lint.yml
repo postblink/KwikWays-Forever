@@ -1,0 +1,35 @@
+name: Lint
+
+# Syntax check and luacheck for the addon on every pull request and on
+# pushes to main. Read-only; nothing is built or published.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lint-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Install Lua 5.1 and luacheck
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends lua5.1 lua-check
+
+      - name: Syntax
+        run: for f in KwikWays/*.lua; do luac5.1 -p "$f" || exit 1; done
+
+      - name: Lint (luacheck)
+        run: luacheck --no-color .
