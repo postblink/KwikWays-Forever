@@ -1,0 +1,19 @@
+# Changelog
+
+Changes to the KwikWays for WoW: Forever source in this repository. The
+packaged release is still pending an upgrade and reload check in the game
+client (see the README), so the entries below describe the published source,
+not a downloadable build.
+
+## Unreleased
+
+- Repository: added a luacheck configuration and a lint workflow that runs
+  on pull requests (no addon files changed).
+
+## 1.0.0 (source snapshot)
+
+- 2026-11-29: First public source snapshot for WoW: Forever 1.60.1
+  (interface `16001`). Features, optional integrations and current limits
+  are described in [`KwikWays/Quickstart.md`](KwikWays/Quickstart.md).
+- 2026-12-04: Long waypoint details now wrap inside the HUD instead of
+  overflowing it.
