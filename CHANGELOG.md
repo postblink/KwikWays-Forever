@@ -15,6 +15,11 @@ not a downloadable build.
 - Fixed: the `/kw walkpath` help and usage lines escape the pipe before
   `retry`, so the client no longer reads `|r` as a colour reset and prints
   `statusetry`.
+- Fixed: with both the Polestar arrow and experimental walking paths on, the
+  arrow stayed on "waypoint has no valid map coordinates" for destinations
+  that did not come from the live map (recorded NPCs, trainers, vendors,
+  entrances and flight points). Path points are now projected on the
+  destination's map.
 
 ## 1.0.0 (source snapshot)
 
