@@ -12,6 +12,9 @@ not a downloadable build.
 - Fixed: `/kw route <uiMapID> <x> <y>` raised a Lua error when a coordinate
   was not a number (for example `1.2.3` or a lone `.`); it now reports an
   unknown destination.
+- Fixed: the `/kw walkpath` help and usage lines escape the pipe before
+  `retry`, so the client no longer reads `|r` as a colour reset and prints
+  `statusetry`.
 
 ## 1.0.0 (source snapshot)
 

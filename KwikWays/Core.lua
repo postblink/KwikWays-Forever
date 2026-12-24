@@ -132,7 +132,7 @@ local HELP = {
     "/kw hud  - toggle the HUD tracker",
     "/kw minimap  - toggle minimap waypoint guidance",
     "/kw polestar <on|off|status>  - opt-in Polestar arrow",
-    "/kw walkpath <on|off|status|retry>  - experimental terrain-aware guidance",
+    "/kw walkpath <on|off|status||retry>  - experimental terrain-aware guidance",
     "/kw speed <auto|multiplier>  - override travel speed (e.g. 1.6, 2)",
     "/kw survey  - record a firsthand flight or boat sample locally",
     "/kw status  - bind location, teleport cooldowns, speed, graph size",
@@ -183,7 +183,7 @@ function Kwik:HandleSlash(input)
             if self.MinimapGuide then self.MinimapGuide:Update() end
             if self.PolestarArrow then self.PolestarArrow:Sync() end
         elseif mode~="" and mode~="status" then
-            self:Print("Usage: /kw walkpath <on|off|status|retry>"); return
+            self:Print("Usage: /kw walkpath <on|off|status||retry>"); return
         end
         if not self.db.settings.walkingPaths then
             self:Print("Walking path off: straight-line guidance is not terrain-verified.")
