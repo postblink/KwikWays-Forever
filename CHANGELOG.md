@@ -9,6 +9,9 @@ not a downloadable build.
 
 - Repository: added a luacheck configuration and a lint workflow that runs
   on pull requests (no addon files changed).
+- Fixed: `/kw route <uiMapID> <x> <y>` raised a Lua error when a coordinate
+  was not a number (for example `1.2.3` or a lone `.`); it now reports an
+  unknown destination.
 
 ## 1.0.0 (source snapshot)
 
