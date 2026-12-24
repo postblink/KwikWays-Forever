@@ -9,6 +9,17 @@ not a downloadable build.
 
 - Repository: added a luacheck configuration and a lint workflow that runs
   on pull requests (no addon files changed).
+- Fixed: `/kw route <uiMapID> <x> <y>` raised a Lua error when a coordinate
+  was not a number (for example `1.2.3` or a lone `.`); it now reports an
+  unknown destination.
+- Fixed: the `/kw walkpath` help and usage lines escape the pipe before
+  `retry`, so the client no longer reads `|r` as a colour reset and prints
+  `statusetry`.
+- Fixed: with both the Polestar arrow and experimental walking paths on, the
+  arrow stayed on "waypoint has no valid map coordinates" for destinations
+  that did not come from the live map (recorded NPCs, trainers, vendors,
+  entrances and flight points). Path points are now projected on the
+  destination's map.
 
 ## 1.0.0 (source snapshot)
 

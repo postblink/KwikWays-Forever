@@ -147,8 +147,11 @@ function Engine:FindDestination(text)
     local mapID, x, y = q:match("^(%d+)%s+([%d%.]+)[%s,]+([%d%.]+)$")
     if mapID then
         x, y = tonumber(x), tonumber(y)
-        if x > 1 or y > 1 then x, y = x / 100, y / 100 end
-        return { mapID = tonumber(mapID), x = x, y = y, name = text }
+        -- "[%d%.]+" also matches text such as "1.2.3" or "."; treat those as a name, not coordinates.
+        if x and y then
+            if x > 1 or y > 1 then x, y = x / 100, y / 100 end
+            return { mapID = tonumber(mapID), x = x, y = y, name = text }
+        end
     end
     local D = Kwik.Data
     local alias = D.Aliases[q]

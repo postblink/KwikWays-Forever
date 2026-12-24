@@ -35,8 +35,9 @@ local function waypoint()
         else
             local goal=target
             target=path:Aim(Kwik.Engine:PlayerPosition())
-            if target and goal.coordinateFrame=="live" then
-                target={c=target.c,wx=target.wx,wy=target.wy,m=goal.m,name=target.name,coordinateFrame="live"}
+            -- Path points carry no map of their own: project them on the goal's map, in the goal's frame.
+            if target then
+                target={c=target.c,wx=target.wx,wy=target.wy,m=goal.m,name=target.name,coordinateFrame=goal.coordinateFrame}
             end
         end
     end
